@@ -1,0 +1,16 @@
+{
+    "telegram": {
+        "token": "7982198664:AAEgrJLiLvTg2h07JYA9Q9uok3edUO-lZ7A",
+        "chat_id": "5342273235",
+        "enabled": true
+    },
+    "trading": {
+        "symbol": "EURUSD",
+        "timeframe": "H1",
+        "risk_per_trade": 0.02,
+        "max_lot_size": 1.0,
+        "sl_multiplier": 1.5,
+        "tp_multiplier": 2.0
+    },
+    "path_to_mt5": "C:\\Program Files\\MetaTrader 5\\terminal64.exe"
+}
